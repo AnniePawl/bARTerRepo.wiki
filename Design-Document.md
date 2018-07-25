@@ -37,6 +37,7 @@ The Message Page is modern and simple. It features artists' profile pictures on 
 ## Tues January 24, 2018 - Get started with Firebase on iOS
 - Install Firebase & Cocoapods
 - Incorporate Firebase into Xcode project
+- Build Login Page
 ​
 ## Wed January 25, 2018 - 
 [List of tasks needed to polish and ship to the app store]
